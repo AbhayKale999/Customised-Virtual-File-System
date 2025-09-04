@@ -1,18 +1,8 @@
-\# Customizable Virtual File System (CVFS) in C++
+\# Customizable Virtual File System (CVFS) in C
 
-
-
-This project is a simulation of a file system implemented in C++. It provides a command-line interface to perform common file operations like creating, deleting, reading, and writing files within a virtual environment.
-
-
-
-
-
-
+This project is a simulation of a file system implemented in C. It provides a command-line interface to perform common file operations like creating, deleting, reading, and writing files within a virtual environment.
 
 \## Features
-
-
 
 \- \*\*In-Memory File System\*\*: Simulates file system structures like Superblocks, Inodes, and File Tables entirely in memory.
 
